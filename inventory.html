@@ -1,0 +1,55 @@
+<html>
+<head>
+    
+        <title>Inventory</title>
+    <link rel="stylesheet" href="inventory.css">
+</head>
+
+<body>
+    <div id="inventory" class="inventory"></div>
+    
+ <nav>
+     <div class="linkss">
+            <img src="logo.jpg" alt="" width="40px">
+            <h2 class="logoname">Melchora Aquino High School-Inventory</h2>
+            
+            </div>
+            <div class="home1">
+            <a href="capstone.html" class="link2">Home</a>
+            <!--<a href="help.html" class="link2">Help</a>-->
+            <a href="Admincontrols.html" class="link2" id="admincontrol">Admin Control</a>
+            <button id="login1" class="button2">Log-in as Admin</button>
+            <button id="add1" class="button2">Add items</button>
+            </div>
+ <!--Add Item-->
+    <div id="floating2">
+         <div id="floating1">
+         <h2>Add Item</h2>
+         <input type="file"  id="img" accept="image" placeholder="Image">
+         <input type="text" id="name" placeholder="Name">
+         <input type="text" id="type" placeholder="Type">
+         <input type="number" id="quantity" placeholder="Quantity" min="1">
+         <button id="save" class="button2">Save</button>
+         <button id="cancel" class="button2">Cancel</button>
+      </div>
+ </div>
+      </div>
+</nav>
+<!--Request Form-->
+
+    <div id="reqform">
+        <div id="reqformcontent">
+      <h2>Request Form</h2>
+      <input type="text" id="reqname" placeholder="Full Name" required class="reqbtn">
+      <input type="text" id="section" placeholder="Grade and Section" required class="reqbtn">
+      <input type="number" id="quantity1" placeholder="Quantity" min="1" required class="reqbtn">
+      <input type="number" id="days" placeholder="How Many Days" min="1" required class="reqbtn"><br>
+      <button id="submitreq" class="b1">Submit</button>
+      <button id="cancelreq" class="b1">Cancel</button>
+      </div>
+    </div>            
+</body>
+<script src="inventory.js"></script>
+</html>
+      
+           
